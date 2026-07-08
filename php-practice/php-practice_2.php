@@ -17,15 +17,15 @@ for ($i = 1; $i < 101; $i++){
 echo $personalInfos[1]['name']. 'の電話番号は'. $personalInfos[1]['tel']. 'です。'. "\n";
 
 //問題2
-foreach ($personalInfos as $x => $y){
-    echo ($x+1). '番目の'. $personalInfos[$x]['name']. 'のメールアドレスは'. $personalInfos[$x]['mail']. 'で、電話番号は'. $personalInfos[$x]['tel']. 'です。'. "\n";
+foreach ($personalInfos as $person => $information){
+    echo ($person+1). '番目の'. $personalInfos[$person]['name']. 'のメールアドレスは'. $personalInfos[$person]['mail']. 'で、電話番号は'. $personalInfos[$person]['tel']. 'です。'. "\n";
 }
 
 //問題3
 $ageList = [25, 30, 18];
 
-foreach ($personalInfos as $x => $y){
-    $personalInfos[$x]['age'] = $ageList[$x];
+foreach ($personalInfos as $person => $information){
+    $personalInfos[$person]['age'] = $ageList[$person];
 }
 
 var_dump($personalInfos);
